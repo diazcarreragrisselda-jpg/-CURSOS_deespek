@@ -1,0 +1,239 @@
+   /* Estilos generales */
+   
+   body {
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       line-height: 1.6;
+       color: #333;
+       margin: 0;
+       padding: 0;
+       background-color: #f8f9fa;
+   }
+   
+   .container {
+       max-width: 1200px;
+       margin: 0 auto;
+       padding: 0 20px;
+   }
+   /* Estilos para imágenes */
+   
+   .concept-image {
+       display: block;
+       margin: 25px auto;
+       max-width: 100%;
+       width: 350px;
+       height: auto;
+       border-radius: 8px;
+       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+       border: 1px solid #e0e0e0;
+   }
+   
+   .centered-image {
+       display: block;
+       margin: 20px auto;
+       max-width: 100%;
+       border-radius: 8px;
+   }
+   /* Estilos para videos */
+   
+   .video-responsive {
+       position: relative;
+       padding-bottom: 56.25%;
+       /* 16:9 */
+       height: 0;
+       overflow: hidden;
+       border-radius: 8px;
+       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+       margin: 20px 0;
+   }
+   
+   .video-responsive iframe {
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100%;
+       border: none;
+   }
+   /* Estilos para texto */
+   
+   .detailed-list li {
+       margin-bottom: 15px;
+   }
+   
+   .module-card {
+       background: rgb(194, 158, 112);
+       border-radius: 10px;
+       padding: 25px;
+       margin: 25px 0;
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+   }
+   
+   .module-header {
+       background: linear-gradient(135deg, #9f8054 0%, #a18055 100%);
+       color: white;
+       padding: 20px;
+       border-radius: 8px;
+       margin-bottom: 20px;
+   }
+   
+   .module-header h3 {
+       margin: 0;
+       font-size: 1.5rem;
+   }
+   
+   .module-content {
+       display: grid;
+       grid-template-columns: 1fr 1fr;
+       gap: 30px;
+       margin-top: 20px;
+   }
+   
+   @media (max-width: 768px) {
+       .module-content {
+           grid-template-columns: 1fr;
+       }
+   }
+   
+   .topic-subtitle {
+       font-weight: bold;
+       color: #f9f7f7;
+       margin-top: 20px;
+       padding-bottom: 10px;
+       border-bottom: 2px solid #221605;
+   }
+   
+   .code-example {
+       background: #f5f5f5;
+       border-left: 4px solid #63480b;
+       padding: 15px;
+       margin: 15px 0;
+       border-radius: 4px;
+       overflow-x: auto;
+   }
+   
+   code {
+       background: #f1f1f1;
+       padding: 2px 6px;
+       border-radius: 3px;
+       font-family: 'Courier New', monospace;
+       color: #d68733;
+   }
+   /* Estilos para el header */
+   
+   header {
+       background: linear-gradient(135deg, #755623 0%, #4b320f 100%);
+       color: white;
+       padding: 60px 0;
+       text-align: center;
+   }
+   
+   .logo {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       gap: 15px;
+       margin-bottom: 20px;
+   }
+   
+   .logo-icon {
+       font-size: 3rem;
+       color: #FFD43B;
+   }
+   
+   .logo-text {
+       font-size: 2.5rem;
+       font-weight: bold;
+   }
+   
+   .logo-text span {
+       color: #5c4a25;
+   }
+   
+   .course-title {
+       font-size: 2.5rem;
+       margin: 20px 0;
+   }
+   
+   .course-subtitle {
+       font-size: 1.2rem;
+       max-width: 800px;
+       margin: 0 auto 30px;
+       opacity: 0.9;
+   }
+   
+   .btn {
+       display: inline-block;
+       background: #77552c;
+       color: #333;
+       padding: 12px 30px;
+       border-radius: 50px;
+       text-decoration: none;
+       font-weight: bold;
+       margin: 10px;
+       transition: transform 0.3s, box-shadow 0.3s;
+   }
+   
+   .btn:hover {
+       transform: translateY(-3px);
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+   }
+   
+   .btn-secondary {
+       background: white;
+       color: #8d662a;
+   }
+   /* Estilos para secciones */
+   
+   .section {
+       padding: 60px 0;
+   }
+   
+   .section-light {
+       background: white;
+   }
+   
+   .section-title {
+       text-align: center;
+       margin-bottom: 40px;
+   }
+   
+   .section-title h2 {
+       color: #523612;
+       font-size: 2.2rem;
+       margin-bottom: 15px;
+   }
+   /* Estilos para el footer */
+   
+   footer {
+       background: #513726;
+       color: white;
+       padding: 40px 0;
+   }
+   
+   .footer-content {
+       display: grid;
+       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+       gap: 40px;
+       margin-bottom: 30px;
+   }
+   
+   .copyright {
+       text-align: center;
+       padding-top: 20px;
+       border-top: 1px solid #75633a;
+       opacity: 0.8;
+   }
+   /* Mejoras de texto */
+   
+   p {
+       text-align: justify;
+       margin-bottom: 15px;
+   }
+   
+   ul {
+       padding-left: 20px;
+   }
+   
+   strong {
+       color: #553e0c;
+   }
